@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><filter id="soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="fadeX" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1920" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".18" stop-color="#fff"/><stop offset=".82" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="edges"><rect width="1920" height="1080" fill="url(#fadeX)"/></mask></defs>
+<path d="M0 800H1920" fill="none" stroke="#7886C4" stroke-width="3" opacity="0.55" stroke-linecap="round" /><path d="M0 880H1920" fill="none" stroke="#FF2438" stroke-width="3" opacity="0.6" stroke-linecap="round" stroke-dasharray="90 70"/><path d="M0 940H1920" fill="none" stroke="#7886C4" stroke-width="2" opacity="0.2" stroke-linecap="round" />
+</svg>

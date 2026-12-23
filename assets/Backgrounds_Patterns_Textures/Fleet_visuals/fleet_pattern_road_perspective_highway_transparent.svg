@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><filter id="soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="fadeX" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1920" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".18" stop-color="#fff"/><stop offset=".82" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="edges"><rect width="1920" height="1080" fill="url(#fadeX)"/></mask></defs>
+<path d="M900 430 80 1080M1020 430l820 650" fill="none" stroke="#7886C4" stroke-width="4" opacity="0.45" stroke-linecap="round" /><path d="M935 430 660 1080M985 430l275 650" fill="none" stroke="#7886C4" stroke-width="2" opacity="0.22" stroke-linecap="round" /><path d="M959 450h2l1 12h-4Z" fill="#FF2438" opacity=".7"/><path d="M957.5 488h5l2.5 34h-10Z" fill="#FF2438" opacity=".7"/><path d="M956 566h8l4 56h-16Z" fill="#FF2438" opacity=".7"/><path d="M954.5 684h11l5.5 78h-22Z" fill="#FF2438" opacity=".7"/><path d="M953 842h14l7 100h-28Z" fill="#FF2438" opacity=".7"/><path d="M951.5 1040h17l8.5 122h-34Z" fill="#FF2438" opacity=".7"/>
+</svg>
